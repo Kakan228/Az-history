@@ -1,2 +1,2 @@
 # Az-history
-SPA
+SPA project about history. Vibecode
